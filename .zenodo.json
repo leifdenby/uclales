@@ -42,9 +42,10 @@
       "resource_type": "software"
     }
   ],
+  "_comment_grants": "001aqnf71 is the ROR ID of UK Research and Innovation (UKRI), NERC's parent body; Zenodo files NERC grants under UKRI and rejects NERC's old Crossref funder DOI (10.13039/501100000270). See https://ror.org/001aqnf71",
   "grants": [
     {
-      "id": "10.13039/501100000270::NE/T003871/1"
+      "id": "001aqnf71::NE/T003871/1"
     }
   ],
   "notes": "Code availability for Clark, Denby, Efstathiou, Webb and Nair (2026), JAMES, accepted (2026MS006067R)."
